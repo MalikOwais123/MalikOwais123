@@ -32,7 +32,7 @@ Here are some ideas to get you started:
 <br />
 <br />
 
-A **Software Engineer Student** 🚀 from Karachi, Pakistan.
+A **Software Engineer** 🚀 from Karachi, Pakistan.
 
  <!-- Currently, I'm a Community Team Member 🙍🏽‍♂️ [@CallmeMehdi](https://github.com/CallmeMehdi), Kaggler 👨🏽‍💻 [@Kaggle](https://www.kaggle.com/mehdimabrouki), and an Artificial Intelligence intern 👨🏽‍💼.  -->
 
@@ -40,10 +40,6 @@ A **Software Engineer Student** 🚀 from Karachi, Pakistan.
 
 **About Me!**
 
-- 👨🏽‍💻 I’m currently working as a Full Stack Engineer at Cloudnosys.
-- 🌱 I’m currently exploring Cloud security using the public cloud providers with the big interest in Web Architectural Engineer.
-- 🤔 My interests are web-automation, video processing and developing some useful and cool stuff xD
-- 💼 I’m pursuing a Bachelor's degree in Software Engineering.
 - 💬 Ask me about anything, I love to answer!
 - 📫 Email me at [malikowaisjavaid@gmail.com](mailto:malikowaisjavaid@gmail.com).
 <!-- - 📝 See my [Curriculum Vitae](https://drive.google.com/file/d/1PxlxLA6vGXslYmwybcA_dlr4uQhq-tkm/view?usp=sharing) to get more info.-->
